@@ -606,5 +606,5 @@ if [ "$COMPRESS_FORMAT" != "none" ]; then
 else
     rm -rf "${OUTPUT_PATH:?}" || abort
     echo "Copying to $OUTPUT_PATH"
-    cp -r "$WORK_DIR/wsa/$ARCH" "$OUTPUT_PATH" || abort
+    cp -R "$WORK_DIR/wsa/$ARCH" "$OUTPUT_PATH" || abort
 fi
